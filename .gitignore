@@ -1,0 +1,17 @@
+# Ambiente virtual Python
+.venv/
+venv/
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+
+# Arquivos temporários do Jupyter
+.ipynb_checkpoints/
+
+# Arquivos com informações locais ou secretas
+.env
+.env.*
+
+# Configurações locais do VSCode
+.vscode/
