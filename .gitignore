@@ -15,3 +15,6 @@ __pycache__/
 
 # Configurações locais do VSCode
 .vscode/
+
+# Base de dados original, mantida localmente
+dados/
